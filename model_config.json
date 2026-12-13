@@ -1,0 +1,28 @@
+{
+  "max_seq_length": 200,
+  "min_char_freq": 2,
+  "test_size": 0.2,
+  "val_size": 0.1,
+  "random_state": 42,
+  "embedding_dim": 64,
+  "num_filters": 128,
+  "kernel_sizes": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "hidden_dim": 128,
+  "dropout_rate": 0.5,
+  "num_classes": 3,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "epochs": 50,
+  "early_stopping_patience": 7,
+  "weight_decay": 0.0001,
+  "model_save_path": "best_1dcnn_model.pt",
+  "vocab_save_path": "char_vocab.pkl",
+  "config_save_path": "model_config.json",
+  "train_csv": "train.csv",
+  "test_csv": "test.csv"
+}
