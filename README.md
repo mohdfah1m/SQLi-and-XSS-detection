@@ -59,11 +59,10 @@ Output Dense + Softmax ──► Probabilities [Benign, SQLi, XSS]
 
 ## 📊 Datasets
 
-| Dataset | Source | Used? | Notes |
-|---------|--------|-------|-------|
-| **HttpParams** | GitHub (MIT) | ✅ Yes | Raw payloads + `attack_type` (norm/sqli/xss) — **ground truth** |
-| **SQL Injection Attack** | Mendeley Data (CC BY 4.0) | ❌ No | **Only engineered features** — no raw payload column |
-| **Large-Scale XSS** | Mendeley Data (CC BY 4.0) | ✅ Yes | `Query` + `Label` (0=benign, 1=xss) — heavily imbalanced |
+| Dataset | Source | Notes |
+|---------|--------|-------|
+| **HttpParams** | GitHub (MIT) | Raw payloads + `attack_type` (norm/sqli/xss) — **ground truth** |
+| **Large-Scale XSS** | Mendeley Data (CC BY 4.0) | `Query` + `Label` (0=benign, 1=xss) — heavily imbalanced |
 
 **Combined Training Data**: ~55–60k samples (stratified across 3 classes)
 
